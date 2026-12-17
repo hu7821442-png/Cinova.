@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CINOVA | Official Website</title>
+<meta name="description" content="Official CINOVA platform. Discover news, updates, features and announcements.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#090a0d;color:#f5f5f5;font-family:Arial,sans-serif;line-height:1.6}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929;position:sticky;top:0;background:#090a0df2}
+.logo{font-size:29px;font-weight:900;letter-spacing:3px;color:#d6bd83}
+nav a{color:#ddd;text-decoration:none;margin-left:17px;font-size:13px}
+.hero{text-align:center;padding:85px 20px 70px;background:radial-gradient(ellipse at top,#343023,#090a0d 65%)}
+.hero h1{font-size:clamp(42px,9vw,76px);letter-spacing:5px}
+.gold{color:#d6bd83}
+.hero p{color:#aaa;margin:15px auto;max-width:550px}
+.btn{display:inline-block;padding:12px 23px;margin:12px 5px;background:#d6bd83;color:#111;text-decoration:none;border-radius:5px;font-weight:bold}
+.btn2{background:transparent;color:#d6bd83;border:1px solid #d6bd83}
+.container{max-width:1100px;margin:auto;padding:45px 20px}
+h2{font-size:27px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#141519;border:1px solid #292a2e;border-radius:12px;padding:22px}
+.card h3{color:#d6bd83;margin-bottom:10px}
+.card p{color:#bbb;font-size:14px}
+.tag{display:inline-block;font-size:11px;padding:4px 9px;border-radius:20px;background:#28271f;color:#e1c98d;margin-bottom:12px}
+hr{border:0;border-top:1px solid #292929;margin:25px 0}
+footer{text-align:center;padding:35px 15px;color:#888;border-top:1px solid #292929}
+footer strong{color:#d6bd83}
+section{scroll-margin-top:85px}
+@media(max-width:600px){header{padding:15px;flex-wrap:wrap;gap:10px}nav a{margin-left:8px;font-size:11px}.hero{padding:65px 15px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">CINOVA</div>
+  <nav>
+    <a href="#about">About</a><a href="#news">News</a>
+    <a href="#updates">Updates</a><a href="#status">Status</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>CIN<span class="gold">OVA</span></h1>
+  <p>THE NEXT GENERATION OF ENTERTAINMENT</p>
+  <p>Movies, Videos, Entertainment and a new digital experience.</p>
+  <a href="#news" class="btn">LATEST NEWS</a>
+  <a href="#updates" class="btn btn2">EXPLORE UPDATES</a>
+</div>
+
+<section id="about" class="container">
+  <h2>About <span class="gold">CINOVA</span></h2>
+  <div class="card"><p>Welcome to CINOVA Official Website. This is the official information center for CINOVA. Discover platform announcements, new features, development progress and upcoming improvements.</p></div>
+</section>
+
+<section id="status" class="container">
+  <h2>Platform <span class="gold">Status</span></h2>
+  <div class="grid">
+    <div class="card"><h3>Current Status</h3><p id="platformStatus"></p></div>
+    <div class="card"><h3>Current Version</h3><p id="version"></p></div>
+    <div class="card"><h3>Next Upgrade</h3><p id="nextUpgrade"></p></div>
+  </div>
+</section>
+
+<section id="news" class="container">
+  <h2>Latest <span class="gold">News</span></h2>
+  <div class="grid" id="newsList"></div>
+</section>
+
+<section id="updates" class="container">
+  <h2>Upcoming <span class="gold">Updates</span></h2>
+  <div class="grid" id="updateList"></div>
+  <hr>
+  <h2>Completed <span class="gold">Upgrades</span></h2>
+  <div class="grid" id="completedList"></div>
+</section>
+
+<section class="container">
+  <h2>Contact & <span class="gold">Information</span></h2>
+  <div class="card">
+    <h3>Official CINOVA Platform</h3>
+    <p>For official announcements and platform information, visit this website regularly.</p>
+    <p style="margin-top:12px">App Download:</p>
+    <a id="downloadLink" href="#" class="btn">DOWNLOAD CINOVA</a>
+  </div>
+</section>
+
+<footer>
+  <strong>CINOVA</strong>
+  <p>THE WORLD OF ENTERTAINMENT</p>
+  <p>© <span id="year"></span> CINOVA. All Rights Reserved.</p>
+  <p>Made by STELLARA Company</p>
+</footer>
+
+<script>
+// EDIT THIS SECTION TO UPDATE YOUR WEBSITE CONTENT.
+
+// PLATFORM INFORMATION
+const SETTINGS = {
+  status: "Development in Progress",
+  version: "1.0",
+  nextUpgrade: "Coming Soon",
+  downloadLink: "#"
+};
+
+// ADD NEWS ITEMS HERE. Copy an item and edit its details.
+const NEWS = [
+  {
+    title: "Welcome to CINOVA",
+    date: "17 December 2026",
+    category: "Announcement",
+    description: "Welcome to the official CINOVA website. Follow us for new announcements."
+  },
+  {
+    title: "Website Launch",
+    date: "17 December 2026",
+    category: "News",
+    description: "The official CINOVA information website is now available."
+  }
+];
+
+// ADD UPCOMING UPDATES HERE.
+const UPDATES = [
+  {
+    title: "New Features",
+    date: "Coming Soon",
+    description: "New platform improvements are planned."
+  },
+  {
+    title: "Performance Improvements",
+    date: "Coming Soon",
+    description: "Further performance improvements are planned."
+  }
+];
+
+// ADD COMPLETED UPGRADES HERE.
+const COMPLETED = [
+  {
+    title: "Official Website",
+    date: "17 December 2026",
+    description: "Official CINOVA information website created."
+  }
+];
+
+document.getElementById("platformStatus").textContent = SETTINGS.status;
+document.getElementById("version").textContent = SETTINGS.version;
+document.getElementById("nextUpgrade").textContent = SETTINGS.nextUpgrade;
+document.getElementById("downloadLink").href = SETTINGS.downloadLink;
+document.getElementById("year").textContent = new Date().getFullYear();
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, char => ({
+    "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
+  })[char]);
+}
+function createCard(item, tag) {
+  return `<div class="card">
+    <span class="tag">${escapeHTML(tag)}</span>
+    <h3>${escapeHTML(item.title)}</h3>
+    <p>${escapeHTML(item.description)}</p>
+    <p style="margin-top:12px;color:#d6bd83">${escapeHTML(item.date || "")}</p>
+  </div>`;
+}
+document.getElementById("newsList").innerHTML = NEWS.map(item => createCard(item, item.category)).join("");
+document.getElementById("updateList").innerHTML = UPDATES.map(item => createCard(item, "UPCOMING")).join("");
+document.getElementById("completedList").innerHTML = COMPLETED.map(item => createCard(item, "COMPLETED")).join("");
+</script>
+</body>
+</html>
